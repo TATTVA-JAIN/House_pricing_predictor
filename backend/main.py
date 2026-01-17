@@ -24,7 +24,8 @@ app.add_middleware(
         "http://localhost:5173",
         "http://localhost:5174",
         "http://localhost:3000",
-        "https://your-frontend-domain.vercel.app",  # Update with your Vercel URL
+        "https://*.vercel.app",  # Vercel deployment
+        "https://*.netlify.app",  # Netlify deployment
     ],
     allow_credentials=True,
     allow_methods=["*"],
